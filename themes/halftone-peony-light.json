@@ -1,0 +1,57 @@
+{
+  "id": "halftone-peony-light",
+  "label": "Halftone Peony",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#2E0718",
+    "primary": "#590829",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#A41850",
+    "sidebar": "#FEF7F9",
+    "sidebarStrong": "#FBEBF0",
+    "card": "#FFF9FB",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#E04A801A",
+    "border": "#5908291A",
+    "borderStrong": "#5908293A",
+    "cardBorder": "#F2B2C985",
+    "cardBorderStrong": "#A418506B",
+    "link": "#A41850",
+    "success": "#116144",
+    "warning": "#964709",
+    "error": "#B0251A"
+  },
+  "syntax": {
+    "comment": "#875266",
+    "punctuation": "#6E3F51",
+    "property": "#8C1946",
+    "deleted": "#B0251A",
+    "inserted": "#116144",
+    "tag": "#B51B48",
+    "constant": "#7F3814",
+    "number": "#964709",
+    "string": "#186043",
+    "attrName": "#9A2348",
+    "builtin": "#590829",
+    "operator": "#6F2A44",
+    "variable": "#2E0718",
+    "attrValue": "#245B3D",
+    "keyword": "#A41850",
+    "function": "#125C73",
+    "className": "#5C2494",
+    "regex": "#781F6C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/peony-branch-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/peony-branch-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

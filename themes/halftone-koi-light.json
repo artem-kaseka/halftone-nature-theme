@@ -1,0 +1,57 @@
+{
+  "id": "halftone-koi-light",
+  "label": "Halftone Koi",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#2E0A04",
+    "primary": "#611406",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#AF2B12",
+    "sidebar": "#FEF8F5",
+    "sidebarStrong": "#FCEDE8",
+    "card": "#FFFAF8",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#E85D3F1C",
+    "border": "#6114061A",
+    "borderStrong": "#6114063A",
+    "cardBorder": "#F7B8A688",
+    "cardBorderStrong": "#AF2B126B",
+    "link": "#AF2B12",
+    "success": "#0F6343",
+    "warning": "#964C06",
+    "error": "#B82218"
+  },
+  "syntax": {
+    "comment": "#8A584C",
+    "punctuation": "#6E443B",
+    "property": "#9C3315",
+    "deleted": "#B82218",
+    "inserted": "#0F6343",
+    "tag": "#A31B4B",
+    "constant": "#7D3B0E",
+    "number": "#8F4A06",
+    "string": "#195E42",
+    "attrName": "#A1261E",
+    "builtin": "#611406",
+    "operator": "#733622",
+    "variable": "#2E0A04",
+    "attrValue": "#245B37",
+    "keyword": "#AF2B12",
+    "function": "#0E5A7A",
+    "className": "#58258F",
+    "regex": "#7F225C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/koi-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/koi-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

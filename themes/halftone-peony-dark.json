@@ -1,0 +1,57 @@
+{
+  "id": "halftone-peony-dark",
+  "label": "Halftone Peony",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1D0610",
+    "foreground": "#FDF0F4",
+    "primary": "#F5B7CC",
+    "primaryForeground": "#1D0610",
+    "codeForeground": "#FFA6C7",
+    "sidebar": "#14040B",
+    "sidebarStrong": "#0C0207",
+    "card": "#2B0A19",
+    "cardStrong": "#390E22",
+    "homeGlow": "#E0528534",
+    "border": "#F5B7CC24",
+    "borderStrong": "#F5B7CC4A",
+    "cardBorder": "#E0528546",
+    "cardBorderStrong": "#F5B7CC6B",
+    "link": "#FFA6C7",
+    "success": "#63E6C3",
+    "warning": "#FAD184",
+    "error": "#FCA5A5"
+  },
+  "syntax": {
+    "comment": "#C68CA2",
+    "punctuation": "#DCADC0",
+    "property": "#FFB6D0",
+    "deleted": "#FCA5A5",
+    "inserted": "#63E6C3",
+    "tag": "#FF94BD",
+    "constant": "#F5B97F",
+    "number": "#FAD184",
+    "string": "#91E8B8",
+    "attrName": "#F5A6B8",
+    "builtin": "#F7C3D5",
+    "operator": "#E8B7C9",
+    "variable": "#FDF0F4",
+    "attrValue": "#A6EBC4",
+    "keyword": "#F99EC2",
+    "function": "#7AD4DE",
+    "className": "#DEC0FA",
+    "regex": "#F0A8E4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/peony-branch-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/peony-branch-chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

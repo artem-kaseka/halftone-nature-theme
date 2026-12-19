@@ -1,0 +1,52 @@
+{
+  "id": "halftone-botanical-light",
+  "label": "Halftone Botanical",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#052116",
+    "primary": "#043020",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0B5E3F",
+    "sidebar": "#F4FAF7",
+    "sidebarStrong": "#E6F4ED",
+    "card": "#F7FCFA",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#2296661C",
+    "border": "#0430201A",
+    "borderStrong": "#0430203A",
+    "cardBorder": "#96D6B985",
+    "cardBorderStrong": "#0B5E3F6B",
+    "link": "#0B5E3F",
+    "success": "#0B5F40",
+    "warning": "#934D06",
+    "error": "#AD2D18"
+  },
+  "syntax": {
+    "comment": "#4A7260",
+    "punctuation": "#3B594B",
+    "property": "#14594A",
+    "deleted": "#AD2D18",
+    "inserted": "#0B5F40",
+    "tag": "#992652",
+    "constant": "#7E3C0F",
+    "number": "#8F4A07",
+    "string": "#1D5F2B",
+    "attrName": "#0E6354",
+    "builtin": "#043020",
+    "operator": "#285444",
+    "variable": "#052116",
+    "attrValue": "#245D3A",
+    "keyword": "#095C3D",
+    "function": "#0A5B6E",
+    "className": "#38428A",
+    "regex": "#7A2B60"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/botanical-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

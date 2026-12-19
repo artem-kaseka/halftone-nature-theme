@@ -1,0 +1,57 @@
+{
+  "id": "halftone-butterfly-light",
+  "label": "Halftone Butterfly",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#04202B",
+    "primary": "#042C3B",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#09617D",
+    "sidebar": "#F3FBFC",
+    "sidebarStrong": "#E4F4F7",
+    "card": "#F6FCFD",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#149AB81C",
+    "border": "#042C3B1A",
+    "borderStrong": "#042C3B3A",
+    "cardBorder": "#90D8E885",
+    "cardBorderStrong": "#09617D6B",
+    "link": "#09617D",
+    "success": "#0F6343",
+    "warning": "#944C05",
+    "error": "#B02B16"
+  },
+  "syntax": {
+    "comment": "#436F7D",
+    "punctuation": "#335661",
+    "property": "#0D5D66",
+    "deleted": "#B02B16",
+    "inserted": "#0F6343",
+    "tag": "#A31C56",
+    "constant": "#7E3B10",
+    "number": "#944C05",
+    "string": "#126142",
+    "attrName": "#14597A",
+    "builtin": "#042C3B",
+    "operator": "#285463",
+    "variable": "#04202B",
+    "attrValue": "#255B34",
+    "keyword": "#09617D",
+    "function": "#194DA8",
+    "className": "#58239C",
+    "regex": "#7C1E70"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/butterfly-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/butterfly-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

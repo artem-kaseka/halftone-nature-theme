@@ -1,0 +1,57 @@
+{
+  "id": "halftone-flora-light",
+  "label": "Halftone Flora",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#0B1A42",
+    "primary": "#0B2A85",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1B4FD8",
+    "sidebar": "#F6F9FF",
+    "sidebarStrong": "#ECF2FE",
+    "card": "#F8FAFF",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#4C82F71C",
+    "border": "#0B2A851A",
+    "borderStrong": "#0B2A853A",
+    "cardBorder": "#A6C2FA7A",
+    "cardBorderStrong": "#1B4FD86B",
+    "link": "#1B4FD8",
+    "success": "#0E6244",
+    "warning": "#984B06",
+    "error": "#B22C16"
+  },
+  "syntax": {
+    "comment": "#536996",
+    "punctuation": "#465A80",
+    "property": "#1D4AA8",
+    "deleted": "#B22C16",
+    "inserted": "#0E6244",
+    "tag": "#A61B52",
+    "constant": "#854308",
+    "number": "#984B06",
+    "string": "#0E5A3C",
+    "attrName": "#1E40AF",
+    "builtin": "#0B2A85",
+    "operator": "#36508A",
+    "variable": "#0B1A42",
+    "attrValue": "#1C5949",
+    "keyword": "#1B4FD8",
+    "function": "#0B5F7A",
+    "className": "#491FB0",
+    "regex": "#8A1A54"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

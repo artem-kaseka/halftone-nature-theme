@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "halftone-nature-theme",
+  "displayName": "Halftone Nature",
+  "description": "Seven animated square-halftone themes in 14 Light and Dark presets: Botanical (Home-only), Peony, Flora, Koi, Jellyfish, Butterfly, and Manta.",
+  "version": "1.1.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Artem",
+    "url": "https://github.com/artem-kaseka"
+  },
+  "homepage": "https://github.com/artem-kaseka/halftone-nature-theme",
+  "repository": "https://github.com/artem-kaseka/halftone-nature-theme",
+  "license": "MIT",
+  "keywords": ["theme", "themes", "halftone", "animated", "wallpaper", "dark", "light", "nature"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "halftone-manta-light",
+  "label": "Halftone Manta",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#06163B",
+    "primary": "#06215E",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1044B0",
+    "sidebar": "#F4F9FE",
+    "sidebarStrong": "#E6F0FC",
+    "card": "#F7FAFF",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#2E7CF01C",
+    "border": "#06215E1A",
+    "borderStrong": "#06215E3A",
+    "cardBorder": "#96C1FA85",
+    "cardBorderStrong": "#1044B06B",
+    "link": "#1044B0",
+    "success": "#0E5E4B",
+    "warning": "#914A06",
+    "error": "#B02916"
+  },
+  "syntax": {
+    "comment": "#4B6994",
+    "punctuation": "#3B5375",
+    "property": "#1C4B8C",
+    "deleted": "#B02916",
+    "inserted": "#0E5E4B",
+    "tag": "#A31B50",
+    "constant": "#7B3D0E",
+    "number": "#914A06",
+    "string": "#115E3C",
+    "attrName": "#145294",
+    "builtin": "#06215E",
+    "operator": "#2E4D7A",
+    "variable": "#06163B",
+    "attrValue": "#1C5C3D",
+    "keyword": "#1044B0",
+    "function": "#0A5E7A",
+    "className": "#4722A8",
+    "regex": "#782470"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/manta-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/manta-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

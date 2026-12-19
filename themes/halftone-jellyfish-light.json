@@ -1,0 +1,57 @@
+{
+  "id": "halftone-jellyfish-light",
+  "label": "Halftone Jellyfish",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFFFF",
+    "foreground": "#170C36",
+    "primary": "#240B5C",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#491FB0",
+    "sidebar": "#F8F6FE",
+    "sidebarStrong": "#EFEAFC",
+    "card": "#FAF8FF",
+    "cardStrong": "#FFFFFF",
+    "homeGlow": "#7C4CE81C",
+    "border": "#240B5C1A",
+    "borderStrong": "#240B5C3A",
+    "cardBorder": "#C4AFF57A",
+    "cardBorderStrong": "#491FB06B",
+    "link": "#491FB0",
+    "success": "#0E6248",
+    "warning": "#984B06",
+    "error": "#B22B24"
+  },
+  "syntax": {
+    "comment": "#665787",
+    "punctuation": "#564973",
+    "property": "#5225A6",
+    "deleted": "#B22B24",
+    "inserted": "#0E6248",
+    "tag": "#A8195E",
+    "constant": "#854308",
+    "number": "#984B06",
+    "string": "#0E5A44",
+    "attrName": "#3D1F9C",
+    "builtin": "#240B5C",
+    "operator": "#503582",
+    "variable": "#170C36",
+    "attrValue": "#1B5B4F",
+    "keyword": "#491FB0",
+    "function": "#0A5D7A",
+    "className": "#1B4FD8",
+    "regex": "#8A1D70"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/jellyfish-home-light.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/jellyfish-chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
